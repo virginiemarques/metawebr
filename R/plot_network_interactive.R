@@ -19,7 +19,7 @@
 #' @param links Links highlighted for the selected taxa: `"both"` (prey and
 #'   predators), `"prey"` or `"predators"`.
 #' @param height,width Size of the plot, in CSS units (e.g. `"700px"` or
-#'   `"100%"`).
+#'   `"100\%"`).
 #'
 #' @return A visNetwork htmlwidget. Print it to show it in the viewer or in an
 #'   R Markdown document, or save it as a stand-alone HTML file with

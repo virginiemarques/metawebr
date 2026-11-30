@@ -22,7 +22,7 @@ nodes are always kept.}
 predators), `"prey"` or `"predators"`.}
 
 \item{height, width}{Size of the plot, in CSS units (e.g. `"700px"` or
-`"100%"`).}
+`"100\%"`).}
 }
 \value{
 A visNetwork htmlwidget. Print it to show it in the viewer or in an
